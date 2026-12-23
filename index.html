@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kevin Guedes | Software e Hardware</title>
+    <meta
+      name="description"
+      content="Portfólio de Kevin Guedes, estudante de Engenharia da Computação. Conheça o AMECO, as tecnologias que uso e meus estudos em software e hardware."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header id="inicio">
+      <a class="logo" href="#inicio" aria-label="Kevin Guedes"><b>&lt;</b>KG<b>/&gt;</b></a>
+      <nav id="menu" aria-label="Navegação principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#stack">Stack</a>
+        <a href="#ameco">AMECO</a>
+        <a href="#publicacoes">Publicações</a>
+        <a href="#estudos">Estudos</a>
+      </nav>
+      <a class="btn" href="https://github.com/KevinGuedes12">
+        <img src="assets/icons/github.svg" alt="" /> GitHub
+      </a>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰
+      </button>
+    </header>
+    <main>
+      <section class="hero" id="sobre">
+        <div>
+          <small>Olá, eu sou</small>
+          <h1>Kevin Guedes<span>.</span></h1>
+          <p class="specialty">Engenharia de Software e Hardware</p>
+          <p>
+            Estudo Engenharia da Computação e gosto de entender como o código conversa com o
+            hardware. Desenvolvo APIs, aplicações web e apps para celular.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#ameco">Conheça o AMECO</a>
+            <a href="#stack">Minha stack</a>
+          </div>
+        </div>
+        <img
+          class="chip"
+          src="assets/images/chip.svg"
+          alt="Ilustração de um processador em camadas com o símbolo de código"
+        />
+      </section>
+
+      <section id="stack">
+        <h2>Minha stack<span>.</span></h2>
+        <div class="stack">
+          <div><img src="assets/icons/typescript.svg" alt="" />TypeScript</div>
+          <div><img src="assets/icons/react.svg" alt="" />React</div>
+          <div><img src="assets/icons/nodedotjs.svg" alt="" />Node.js</div>
+          <div><img src="assets/icons/firebase.svg" alt="" />Firebase</div>
+          <div><img src="assets/icons/c.svg" alt="" />C</div>
+          <div><img src="assets/icons/linux.svg" alt="" />Linux</div>
+          <div><img src="assets/icons/git.svg" alt="" />Git</div>
+        </div>
+      </section>
+
+      <section id="ameco" class="pair">
+        <div class="art"><img src="assets/images/ameco.svg" alt="" />AMECO</div>
+        <div>
+          <small>Projeto em destaque</small>
+          <h2>AMECO<span>.</span></h2>
+          <strong>2º lugar no InovaTech 2026</strong>
+          <p>
+            Com o AMECO, você fotografa uma conta de água ou energia e acompanha como seu consumo
+            muda ao longo dos meses.
+          </p>
+          <p>
+            Em uma equipe de quatro pessoas, desenvolvi a autenticação, o painel de consumo e a
+            leitura das contas com inteligência artificial.
+          </p>
+          <details>
+            <summary>Como construí o app</summary>
+            <p>
+              Usei React Native e TypeScript nas telas e Firestore para atualizar os gráficos em
+              tempo real. No servidor Node.js, comprimi as imagens com Sharp antes de enviá-las à
+              API da OpenAI. Isso reduziu o volume de dados enviados em cerca de 60%.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="pair" id="publicacoes">
+        <article>
+          <small>Publicações</small>
+          <h2>Artigos e livros<span>.</span></h2>
+          <p>Ainda não há publicações disponíveis neste portfólio.</p>
+        </article>
+        <article id="estudos">
+          <small>Em andamento</small>
+          <h2>Meus estudos<span>.</span></h2>
+          <p>
+            Na graduação em Engenharia da Computação, exploro a relação entre software e hardware.
+            Também estudo desenvolvimento backend, APIs e bancos de dados.
+          </p>
+        </article>
+      </section>
+    </main>
+    <footer><strong>Kevin Guedes</strong><a href="#inicio">Voltar ao início</a></footer>
+  </body>
+</html>
